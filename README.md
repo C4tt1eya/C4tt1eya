@@ -25,14 +25,14 @@
 </p>
 
 <!--START_SECTION:waka-->
-📅 **I'm Most Productive on Wednesday** 
+📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   1615 commits        █████░░░░░░░░░░░░░░░░░░░░   20.67 % 
-Tuesday                  1582 commits        █████░░░░░░░░░░░░░░░░░░░░   20.24 % 
-Wednesday                1632 commits        █████░░░░░░░░░░░░░░░░░░░░   20.88 % 
-Thursday                 1417 commits        █████░░░░░░░░░░░░░░░░░░░░   18.13 % 
-Friday                   1419 commits        █████░░░░░░░░░░░░░░░░░░░░   18.16 % 
+Monday                   1648 commits        █████░░░░░░░░░░░░░░░░░░░░   20.92 % 
+Tuesday                  1613 commits        █████░░░░░░░░░░░░░░░░░░░░   20.47 % 
+Wednesday                1632 commits        █████░░░░░░░░░░░░░░░░░░░░   20.71 % 
+Thursday                 1417 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.98 % 
+Friday                   1419 commits        █████░░░░░░░░░░░░░░░░░░░░   18.01 % 
 Saturday                 66 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
 Sunday                   84 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
 ```
